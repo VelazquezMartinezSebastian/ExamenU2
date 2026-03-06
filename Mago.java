@@ -20,6 +20,7 @@ public class Mago extends Personaje{
         this.mana += 20; 
 
     }
+    
 
 }
 

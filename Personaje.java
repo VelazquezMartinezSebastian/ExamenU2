@@ -5,6 +5,7 @@ public class Personaje {
     private int nivel = 0;
     static int totalPersonajes = 0;
     public void Personaje() {
+        totalPersonajes++;
      
     }
     public Personaje(String nombre, int edad, String raza, int nivel) {
@@ -12,6 +13,7 @@ public class Personaje {
         this.edad = edad;
         this.raza = raza;
         this.nivel = nivel;
+        totalPersonajes++;
 
     }
     public void mostrarInfo(){
