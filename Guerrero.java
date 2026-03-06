@@ -6,6 +6,21 @@ public class Guerrero extends Personaje {
         super(nombre, edad, raza, nivel);
         this.arma = arma;
         this.fuerza = fuerza;
+
+        
     }
+
     
+    public void atacar() {
+        System.out.println("El guerrero " + getNombre() + " ataca con su " + arma);
+    }
+
+    public void entrenarFuerza() {
+         this.fuerza += 5; 
+    }
+    public void mostrarFuerza() { System.out.println("Fuerza actual: " + fuerza); 
+
+    }
 }
+    
+
